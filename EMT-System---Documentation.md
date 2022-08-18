@@ -2,4 +2,4 @@
 
 # Content
 
-* Auth API documentation
+* [Auth API documentation](https://github.com/kamneklogs/emt-system/wiki/Auth-API-documentation)
